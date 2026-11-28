@@ -1,0 +1,7 @@
+services:
+  bvgc-bot:
+    build: .
+    restart: unless-stopped   # starts on boot and restarts after a crash
+    env_file: .env
+    volumes:
+      - ./data:/data          # data.json, records and backups are kept in ./data

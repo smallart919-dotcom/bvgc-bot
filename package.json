@@ -1,0 +1,22 @@
+{
+  "name": "bvgc-bot",
+  "version": "1.0.0",
+  "description": "British Virtual Gliding Club Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
